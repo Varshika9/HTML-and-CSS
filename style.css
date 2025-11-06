@@ -1,0 +1,53 @@
+body,html{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+}
+.container {
+    background: linear-gradient(135deg,#ffe4c4,#f3c38a);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.content{
+    border-radius: 5%;
+    text-align: center;
+    background-color: rgba(255, 255,255, 0.9);
+    padding:2rem;
+    width: 400px;
+}
+.logo{
+    width: 150px;
+  object-fit: contain;
+  border-radius: 5%;
+}
+h1 {
+    color: brown;
+    margin-bottom: 20px;
+}
+p{
+    color: darkred;
+    margin-bottom: 20px;
+}
+form{
+    display:flex;
+    flex-direction: column;
+}
+input[type="email"]{
+    padding: 3%;
+    border-radius: 5%;
+    border: 1px solid;
+    margin-bottom: 20px;
+}
+button{
+    padding: 3%;
+    border-radius: 5%;
+    background-color: darkkhaki;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+button:hover{
+    background: #f4a749;    
+}

@@ -1,0 +1,316 @@
+<!-- Change Text Color
+Task: Change the color of a paragraph's text to blue.
+Instructions:
+Use the color property in CSS to change the text color.
+ -->
+<html>
+<head>
+     <style >
+            
+p{
+    color: blue;
+}
+            
+    </style>
+        
+</head>
+<body>
+    <p>This is a blue pargagraph.</p>
+</body>
+</html>
+<!-- Style a Button
+Task: Style a button to have a blue background, white text, and rounded corners.
+Instructions:
+Use the background-color, color, and border-radius properties to style the button.
+Apply padding for better appearance.
+Keep the following values for the attributes:
+Background color must be blue
+Text color must be white
+vertical padding must be 10px
+Horizontal padding must be 20px
+Border radius must be 5px
+Border must be none -->
+<html lang="en">
+<head>
+</head>
+<style>
+    button{
+        background-color: blue;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        border: none;
+    }
+</style>
+<body>
+    <button type="button">Button</button>
+</body>
+</html>
+<!-- Add a Dashed Border with Border Radius
+Task: Create a div with a dashed border and rounded corners.
+Instructions:
+Use the border, border-style, and border-radius properties to achieve the desired styling.
+The border should be dashed, with a thickness of 3px and rounded corners of 10px. -->
+<html>
+    <head>
+        <style>
+            .dashed-border-box {
+                border-width: 3px;
+                border-style: dashed;
+                border-radius: 10px;
+                border-color: #000000;
+                padding: 20px;
+                width: 200px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="dashed-border-box">
+            Dashed Border with Rounded Corners
+        </div>
+    </body>
+</html>
+<!-- Styling Text with Font Properties
+Task: Create a paragraph of text and apply various font properties such as color, weight, size, and style.
+Instructions:
+Create a paragraph (<p>) element with the class name styled-text.
+Apply the following styles to the text:
+Set the font color to red.
+Make the text bold.
+Set the font size to 18px
+Apply an italic style to the text. -->
+<html>
+    <head>
+        <style>
+            .styled-text {
+                color: red;
+                font-weight: bold;
+                font-size: 18px;
+                font-style: italic;
+            }
+        </style>
+    </head>
+    <body>
+        <p class="styled-text">This is a styled paragraph of text.</p>
+    </body>
+</html>
+<!-- Create a Box with Padding and Margin
+Here’s a CSS exercise focused on using padding and margin to create spacing around and within elements:
+Create a Box with Padding and Margin
+Task: Create a div element with specific padding and margin values to control the spacing around and within the box.
+Instructions:
+Create a div element with the class name box.
+Apply the following styles to the box:
+Set padding of 20px on all sides.
+Set a margin of 30px on all sides.
+Add a blue background color to the box so the padding is clearly visible -->
+<html>
+    <head>
+        <style>
+            .box {
+                padding: 20px;
+                margin: 30px;
+                background-color: blue;
+                border: 2px solid red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box">This box has padding and margin applied.</div>
+    </body>
+</html>
+<!-- Create a Circle Using Border Radius
+Task: Create a div element that appears as a perfect circle using the border-radius property.
+Instructions:
+Create a div element with the class name circle.
+Apply the following styles to the div:
+Set a width and height of 100px.
+Use the border-radius property to make the div a perfect circle.
+Add a red background color to make the circle visible. -->
+<html>
+    <head>
+        <style>
+            .circle {
+                width: 100px;
+                height: 100px;
+                background-color: red;
+                border-radius: 50%;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="circle"></div>
+    </body>
+</html>
+<!-- Add a Box Shadow to an Element
+Task: Create a div element and apply a shadow effect using the box-shadow property.
+Instructions:
+Create a div element with the class name shadow-box.
+Apply the following styles to the div:
+Set a width and height of 200px.
+Use the box-shadow property to add a shadow effect to the box.
+The shadow should have the following properties:
+Horizontal offset of 10px.
+Vertical offset of 10px.
+Blur radius of 15px.
+Shadow color should be gray. -->
+<html>
+    <head>
+        <style>
+            .shadow-box {
+                width: 200px;
+                height: 200px;
+                background-color: green;
+                box-shadow: 10px 10px 15px gray;
+                border: 1px solid #ccc;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="shadow-box"></div>
+    </body>
+</html>
+<!-- Positions In CSS
+Task: Create a layout where three elements are positioned using static, relative, and absolute positioning. Each element should be clearly distinguishable with different background colors.
+Instructions:
+Create a container div with the class name parent-container.
+Inside the container, create three div elements:
+The first element should have the class name static-box and be positioned normally in the document flow without any top/bottom/left/right.
+The second element should have the class name relative-box and be positioned 50px to the right and 50px down from its normal position.
+The third element should have the class name absolute-box and be positioned 30px from the top and 30px from the left of the container.
+Apply background colors to each element to make their positions clear. -->
+<html>
+    <head>
+        <style>
+            .parent-container {
+                position: relative;
+                width: 400px;
+                height: 400px;
+                background-color: yellow;
+            }
+ 
+            .static-box {
+                position: static;
+                width: 100px;
+                height: 100px;
+                background-color: blue;
+            }
+ 
+            .relative-box {
+                position: relative;
+                width: 100px;
+                height: 100px;
+                background-color: green;
+                top: 50px;
+                left: 50px;
+            }
+ 
+            .absolute-box {
+                position: absolute;
+                width: 100px;
+                height: 100px;
+                background-color: red;
+                top: 30px;
+                left: 30px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="parent-container">
+            <div class="static-box">Static</div>
+            <div class="relative-box">Relative</div>
+            <div class="absolute-box">Absolute</div>
+        </div>
+    </body>
+</html>
+<!-- Create a Responsive Flexbox Layout
+Task: Create a simple responsive layout using Flexbox where three boxes are aligned horizontally, centered both vertically and horizontally within the container, and wrap to the next line on smaller screens.
+Instructions
+Create a container div with the class name flex-container.
+Inside the container, create three div elements with the class name flex-item.
+Apply Flexbox properties to:
+Center the items horizontally and vertically.
+Ensure the items are spaced evenly within the container.
+Allow the items to wrap to the next line when the screen width is reduced.
+Style each flex-item with a fixed width and height, and give each one a red background color for distinction. Give a yellow color to the parent div for distinction. -->
+<html>
+    <head>
+        <style>
+            .flex-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                width: 100%;
+                height: 100vh;
+                background-color: yellow;
+            }
+ 
+            .flex-item {
+                width: 200px;
+                height: 200px;
+                margin: 10px;
+                text-align: center;
+                line-height: 200px;
+                color: white;
+                font-size: 20px;
+                background-color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-container">
+            <div class="flex-item">1</div>
+            <div class="flex-item">2</div>
+            <div class="flex-item">3</div>
+        </div>
+    </body>
+</html>
+<!-- Create a 3x3 Grid Layout
+Task: Create a 3x3 grid layout where each cell contains a numbered box. The grid should be responsive, and the boxes should adjust their size based on the container's width.
+Instructions:
+Create a container div with the class name grid-container.
+Inside the container, create nine div elements with the class name grid-item.
+Use CSS Grid to arrange the grid-item elements into a 3x3 grid.
+Style each grid-item with a background color, padding, and centered text.
+Ensure the grid is responsive so that when the container's width decreases, the grid items maintain their aspect ratio. -->
+<html>
+    <head>
+        <style>
+            .grid-container {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(3, 1fr);
+                gap: 10px;
+                width: 100%;
+                height: 100vh;
+                padding: 10px;
+                box-sizing: border-box;
+            }
+ 
+            .grid-item {
+                background-color: red;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-size: 24px;
+                color: white;
+                border-radius: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="grid-container">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">6</div>
+            <div class="grid-item">7</div>
+            <div class="grid-item">8</div>
+            <div class="grid-item">9</div>
+        </div>
+    </body>
+</html>
